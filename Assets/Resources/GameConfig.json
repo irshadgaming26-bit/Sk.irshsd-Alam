@@ -1,0 +1,8 @@
+{
+  "gameTitle": "JADUI MOBILE LIFE",
+  "version": "1.0.0",
+  "startingCoins": 250,
+  "androidPackage": "com.jaduimobile.life",
+  "targetOrientation": "Landscape",
+  "graphicsTiers": ["Low", "Medium", "High"]
+}

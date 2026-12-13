@@ -1,0 +1,6 @@
+{
+  "name": "JADUI MOBILE LIFE",
+  "description": "Android 3D cartoon open-world life simulator Unity project featuring Jadui Mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
